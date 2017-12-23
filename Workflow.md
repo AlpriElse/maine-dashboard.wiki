@@ -4,7 +4,7 @@
     * `16-course-browsing`
 3. Work on branch
 4. Add, commit, pull, push
-    * Follow [version control styling wiki](https://github.com/CS196Illinois/schedule-optimizer/wiki/VCS-Styling)
+    * Follow [version control styling wiki](https://github.com/AlpriElse/Maine-Dashboard/wiki/VCS-Styling)
 5. Once finished, pull dev branch into issue branch
 6. Resolve merge conflicts
 7. Submit pull request into dev branch for the milestone
